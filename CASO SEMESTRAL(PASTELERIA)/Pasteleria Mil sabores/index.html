@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelería Mil Sabores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <section id="first">
+        <nav>
+          <div class="logo"><img src="logo/logo.jpg" alt="">
+            <a href="#">Inicio</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Contacto</a>
+            <a href="#">Blog</a>
+            <a href="#" id="btnCatalogo">Catálogo</a>
+            <a href="#" id=" trackBtn">Seguimiento de pedidos</a>
+            <a href="#" id="cartBtn">🛒 Carrito</a>
+            <a href="#" id="logoutBtn">Cerrar sesión</a>
+        </nav>
+    </section>
+
+    <section id="second">
+        <h1>Bienvenidos a Pastelería Mil Sabores</h1>
+        <p>Celebrando 50 años de dulzura, tradición e innovación.</p>
+    </section>
+
+    <section id="perfil" class="perfil">
+    <h2>👤 Mi Perfil</h2>
+    <p id="perfilInfo">Cargando datos de usuario...</p>
+    </section>
+
+    <section class="filtros">
+    <input type="text" id="searchInput" placeholder="Buscar producto..." />
+    <select id="categoryFilter">
+      <option value="all">Todas las categorías</option>
+      <option value="torta">Tortas</option>
+      <option value="postre">Postres</option>
+      <option value="vegano">Veganos</option>
+      <option value="sin-gluten">Sin Gluten</option>
+      <option value="Especiales">Especiales</option>
+    </select>
+    <select id="priceFilter">
+      <option value="all">Todos los precios</option>
+      <option value="low">Menos de $20.000</option>
+      <option value="mid">$20.000 - $50.000</option>
+      <option value="high">Más de $50.000</option>
+    </select>
+    </section>
+
+    <section id="fourth">
+        <h1>Productos Destacados</h1>
+        <div id="clients">
+            <div class="client" style="background-image: url('imagen/Torta-Cuadrada.png');"></div>
+            <div class="client" style="background-image: url('imagen/Torta-de-vainilla.jpg');"></div>
+            <div class="client" style="background-image: url('imagen/Torta-manjar.jpg');"></div>
+        </div>
+    </section>
+    <section id="fifth">
+        <div class="texts">
+            <p>Disfruta de nuestras delicias: tortas, postres individuales, sin azúcar, sin gluten y veganos,
+               para cada ocasión.</p>
+            <p>Pastelería</p>
+            <p>Mil Sabores</p>
+        </div>
+    </section>
+    <section id="catalogo" class="catalogo">
+    <h2>Nuestros Productos</h2>
+    <div class="card" data-name="Torta Chocolate" data-category="Tortas" data-price="45000">
+        <img src="imagen/Torta-Cuadrada.png" alt="Torta Cuadrada de Chocolate">
+            <p>$45.000 CLP</p>
+            <h3>Torta Cuadrada de Chocolate</h3>
+            <p class="desc">Deliciosa torta de chocolate con capas de ganache y un toque de avellanas.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Torta de Fruta"  data-category="Tortas" data-price="50000">
+        <img src="imagen/Torta-Fruta.jpg" alt="Torta de Frutas">
+            <p>$50.000 CLP</p>
+            <h3>Torta de Frutas</h3>
+            <p class="desc">Bizcocho de vainilla con frutas frescas y crema chantilly.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    <div class="card" data-name=" Torta de vainilla" data-category="Tortas" data-price="40000">
+        <img src="imagen/Torta-de-vainilla.jpg" alt="Torta de Vainilla">
+            <p>$40.000 CLP</p>
+            <h3>Torta Circular de Vainilla</h3>
+            <p class="desc">Bizcocho de vainilla con crema pastelera y glaseado.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name=" Torta Manjar" data-category=" Tortas" data-price="42000">
+        <img src="imagen/Torta-manjar.jpg" alt="Torta de Manjar"
+            <p>$42.000 CLP</p>
+            <h3>Torta Circular de Manjar</h3>
+            <p class="desc">Torta tradicional chilena con manjar y nueces.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Mousse de chocolate" data-category="Postres" data-price="5000">
+        <img src="imagen/mousse-chocolate.jpg" alt="Mousse de Chocolate">
+            <p>$5.000 CLP</p>
+            <h3>Mousse de Chocolate</h3>
+            <p class="desc">Exquisito mousse de chocolate con capas de bizcocho y crocante.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Tiramisú Clasico" data-category="Postres" data-price="5500">
+        <img src="imagen/Tiramisu-clasico.jpg" alt="Tiramisú Clásico">
+            <p>$5.500 CLP</p>
+            <h3>Tiramisú Clásico</h3>
+            <p class="desc">Postre italiano individual con capas de café, mascarpone y cacao.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Torta sin azucar de Naranja" data-category=" Tortas" data-price="48000">
+        <img src="imagen/Torta-Sin-Azúcar-de-Naranja.webp" alt="Torta Sin Azúcar de Naranja">
+            <p>$48.000 CLP</p>
+            <h3>Torta Sin Azúcar de Naranja</h3>
+            <p class="desc">Torta ligera endulzada naturalmente, ideal para opciones saludables.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Cheesecake Sin Azúcar" data-category="Postres" data-price="47000">
+        <img src="imagen/cheese-cake.jpg" alt="Cheesecake Sin Azúcar">
+            <p>$47.000 CLP</p>
+            <h3>Cheesecake Sin Azúcar</h3>
+            <p class="desc">Suave y cremoso cheesecake, perfecto para disfrutar sin culpa.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Empanada de Manzana" data-category="Postres" data-price="3000">
+        <img src="imagen/empanadas-manzana.jpg" alt="Empanada de Manzana">
+            <p>$3.000 CLP</p>
+            <h3>Empanada de Manzana</h3>
+            <p class="desc">Masa hojaldrada rellena de manzana dulce.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Tarta de Santiago" data-category="Postres" data-price="6000">
+        <img src="imagen/tarta-de-santiago.jpg" alt="Tarta de Santiago">
+            <p>$6.000 CLP</p>
+            <h3>Tarta de Santiago</h3>
+            <p class="desc">Postre gallego de almendra, esponjoso y aromático.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Brownie Sin Gluten" data-category="Sin Gluten" data-price="4000">
+        <img src="imagen/Brownies-sin-gluten.jpg" alt="Brownie Sin Gluten">
+            <p>$4.000 CLP</p>
+            <h3>Brownie Sin Gluten</h3>
+            <p class="desc">Brownie apto para celíacos y dietas especiales.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Pan Sin Gluten" data-category="Sin Gluten" data-price="3500">
+        <img src="imagen/pan-sin-gluten.jpg" alt="Pan Sin Gluten">
+            <p>$3.500 CLP</p>
+            <h3>Pan Sin Gluten</h3>
+            <p class="desc">Hecho con harina de arroz integral, suave y sabroso.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Torta Vegana de Chocolate" data-category="Tortas" data-price="50000">
+        <img src="imagen/torta-vegana-chocolate-arandanos.jpg" alt="Torta Vegana de Chocolate">
+            <p>$50.000 CLP</p>
+            <h3>Torta Vegana de Chocolate</h3>
+            <p class="desc">Torta vegana de chocolate, rellena y decorada con arándanos.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Galletas Veganas de Avena" data-category="Vegana" data-price="4500">
+        <img src="imagen/galletas-avena-veganas.jpg" alt="Galletas Veganas de Avena">
+            <p>$4.500 CLP</p>
+            <h3>Galletas Veganas de Avena</h3>
+            <p class="desc">Dulces, deliciosas, veganas y nutritivas.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Torta Especial de Cumpleaños" data-category="Tortas" data-price="55000">
+        <img src="imagen/Torta-especial.jpg" alt="Torta Especial de Cumpleaños">
+            <p>$55.000 CLP</p>
+            <h3>Torta Especial de Cumpleaños</h3>
+            <p class="desc">Personalizable para ocasiones especiales.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    </div>
+    <div class="card" data-name="Torta de Boda" data-category="Especiales" data-price="60000">
+        <img src="imagen/Torta-Boda.jpg" alt="Torta Especial de Boda">
+            <p>$60.000 CLP</p>
+            <h3>Torta Especial de Boda</h3>
+            <p class="desc">Elegante torta diseñada para bodas.</p>
+            <button class="btn-cart addCartBtn">Añadir al carrito</button>
+        </div>
+    <div class="cart" id="cart">
+        <h2>🛒 Carrito</h2>
+            <div id="cartItems"></div>
+            <p class="cart-total">Total: $<span id="cartTotal">0</span> CLP</p>
+            <button class="btn-cart" id="closeCart">Cerrar</button>
+            <button class="btn-cart" id="checkoutBtn">Finalizar compra</button>
+    </div>
+
+    <section id="seguimiento" class="seguimiento">
+        <h2>📦 Seguimiento de pedidos</h2>
+            <input type="text" id="orderInput" placeholder="Ingresa tu número de pedido">
+            <button class="btn" id="trackBtn">Consultar</button>
+            <p id="orderStatus"></p>
+    </section>
+        <section id="blog" class="blog">
+            <h2>📰 Blog de Mil Sabores</h2>
+            <article>
+                <h3>Consejos para elegir la torta perfecta</h3>
+                <p>Descubre cómo seleccionar la torta ideal para cada ocasión...</p>
+                <a href="#">Leer más</a>
+            </article>
+            <article>
+                <h3>Recetas secretas de la abuela</h3>
+                <p>Una mirada a las recetas tradicionales que inspiran nuestras tortas...</p>
+                <a href="#">Leer más</a>
+            </article>
+        </section>
+
+    <footer class="footer">
+        <p>© 2025 Pastelería Mil Sabores - Todos los derechos reservados</p>
+        <p><a href="#about">About Us</a> | <a href="#contact">Contacto</a> | <a href="#blog">Blog</a></p>
+    </footer>
+        
+    </div>
+ <script src="function.js"></script>
+</section>
+
+<script>
+  const sesion = sessionStorage.getItem('milSabores_session');
+  if(!sesion){
+    window.location.href="login.html";
+  }
+  const logoutBtn = document.getElementById('logoutBtn');
+  if(logoutBtn){
+    logoutBtn.addEventListener('click', (e)=>{
+      e.preventDefault();
+      sessionStorage.removeItem('milSabores_session');
+      window.location.href="login.html";
+    });
+  }
+</script>
+</body>
+</html>
