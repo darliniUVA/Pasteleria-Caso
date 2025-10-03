@@ -69,8 +69,6 @@ formRegister?.addEventListener('submit', async e => {
     if(email.endsWith("@duoc.cl")){
         discounts.push({type:"Correo institucional Duoc", value:"Torta gratis en tu cumpleaños"});
         }
-    users[email] = {name, age, email, passHash: hashed, discounts};
-    writeUsers(users);
 
     showMsg(msg,"Registro exitoso ✔ Serás redirigido al login...",false);
     setTimeout(() => window.location.href="login.html", 1500);
